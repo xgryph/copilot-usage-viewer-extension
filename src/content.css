@@ -340,11 +340,3 @@ details.cuv-history:not([open]) .cuv-history-chevron {
   margin-left: auto;
 }
 
-/* ── Note ────────────────────────────────────────────────────────────── */
-
-.cuv-note {
-  font-size: 12px;
-  color: var(--color-fg-muted, #656d76);
-  margin: 0;
-  line-height: 1.5;
-}

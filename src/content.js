@@ -157,7 +157,7 @@
 
   function buildHistoryHTML(history) {
     if (history.length < 2) {
-      return '<p class="cuv-history-empty">Visit again tomorrow — history builds up one snapshot per day.</p>';
+      return '<p class="cuv-history-empty">A snapshot is saved each time you open this page. Come back after using Copilot and a chart will appear here.</p>';
     }
 
     const recent = history.slice(-CHART_BARS);
@@ -287,13 +287,6 @@
         </summary>
         ${buildHistoryHTML(history)}
       </details>
-
-      <p class="cuv-note">
-        Please note that there may be a delay in the displayed usage percentage.
-        The premium request entitlement for your plan will reset at the start of next month.
-        To enable additional premium requests,
-        <a href="/settings/billing/budgets" class="Link Link--underline">update your Copilot premium request budget</a>.
-      </p>
     `;
   }
 

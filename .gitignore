@@ -1,0 +1,18 @@
+# Build outputs
+dist/
+*.zip
+*.crx
+
+# Node (for any future build tooling)
+node_modules/
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

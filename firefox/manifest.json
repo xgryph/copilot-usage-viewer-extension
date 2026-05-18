@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Copilot Usage Viewer",
+  "version": "1.0.0",
+  "description": "Shows real GitHub Copilot premium request usage, bypassing the 100% cap on the features page.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "copilot-usage-viewer@extension",
+      "strict_min_version": "127.0"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/settings/copilot/features*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": ["https://github.com/*"],
+  "icons": {
+    "16":  "icons/icon16.png",
+    "48":  "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

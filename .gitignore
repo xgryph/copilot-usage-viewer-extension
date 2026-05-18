@@ -1,4 +1,4 @@
-# Build outputs
+# Build outputs and packaged extensions
 dist/
 *.zip
 *.crx

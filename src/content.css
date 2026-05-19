@@ -26,7 +26,7 @@
 .cuv-title {
   font-weight: 600;
   font-size: 14px;
-  color: var(--color-fg-default, #1f2328);
+  color: var(--color-fg-default, light-dark(#e6edf3, #1f2328));
 }
 
 .cuv-badge {
@@ -35,9 +35,9 @@
   font-weight: 500;
   padding: 1px 7px;
   border-radius: 20px;
-  background: var(--color-neutral-muted, rgba(175, 184, 193, 0.2));
-  color: var(--color-fg-muted, #656d76);
-  border: 1px solid var(--color-border-muted, #d0d7de);
+  background: var(--color-neutral-muted, light-dark(rgba(110, 118, 129, 0.4), rgba(175, 184, 193, 0.2)));
+  color: var(--color-fg-muted, light-dark(#8b949e, #656d76));
+  border: 1px solid var(--color-border-muted, light-dark(#30363d, #d0d7de));
   text-transform: capitalize;
 }
 
@@ -53,7 +53,7 @@
 .cuv-track {
   height: 8px;
   border-radius: 6px;
-  background: var(--color-neutral-muted, rgba(175, 184, 193, 0.2));
+  background: var(--color-neutral-muted, light-dark(rgba(110, 118, 129, 0.4), rgba(175, 184, 193, 0.2)));
   overflow: hidden;
 }
 
@@ -86,20 +86,20 @@
 }
 
 .cuv-delta-neutral {
-  color: var(--color-fg-muted, #656d76);
-  background: var(--color-canvas-subtle, #f6f8fa);
-  border-color: var(--color-border-muted, #d0d7de);
+  color: var(--color-fg-muted, light-dark(#8b949e, #656d76));
+  background: var(--color-canvas-subtle, light-dark(#161b22, #f6f8fa));
+  border-color: var(--color-border-muted, light-dark(#30363d, #d0d7de));
 }
 
 .cuv-delta-reset {
   color: var(--color-attention-fg, #9a6700);
-  background: var(--color-attention-subtle, #fff8c5);
-  border-color: var(--color-attention-muted, #d4a72c);
+  background: var(--color-attention-subtle, light-dark(#3d2e00, #fff8c5));
+  border-color: var(--color-attention-muted, light-dark(#9e6a03, #d4a72c));
 }
 
 .cuv-delta-change {
-  background: var(--color-canvas-subtle, #f6f8fa);
-  border-color: var(--color-border-muted, #d0d7de);
+  background: var(--color-canvas-subtle, light-dark(#161b22, #f6f8fa));
+  border-color: var(--color-border-muted, light-dark(#30363d, #d0d7de));
 }
 
 /* Inherit the status colour (cuv-ok / cuv-warn / cuv-danger) for text */
@@ -123,14 +123,14 @@
   gap: 2px;
   padding: 8px 12px;
   border-radius: 6px;
-  background: var(--color-canvas-subtle, #f6f8fa);
-  border: 1px solid var(--color-border-muted, #d0d7de);
+  background: var(--color-canvas-subtle, light-dark(#161b22, #f6f8fa));
+  border: 1px solid var(--color-border-muted, light-dark(#30363d, #d0d7de));
 }
 
 .cuv-stat-label {
   font-size: 11px;
   font-weight: 500;
-  color: var(--color-fg-muted, #656d76);
+  color: var(--color-fg-muted, light-dark(#8b949e, #656d76));
   text-transform: uppercase;
   letter-spacing: 0.4px;
 }
@@ -138,7 +138,7 @@
 .cuv-stat-value {
   font-size: 18px;
   font-weight: 700;
-  color: var(--color-fg-default, #1f2328);
+  color: var(--color-fg-default, light-dark(#e6edf3, #1f2328));
   letter-spacing: -0.5px;
 }
 
@@ -153,7 +153,7 @@
   flex-wrap: wrap;
   gap: 8px;
   font-size: 12px;
-  color: var(--color-fg-muted, #656d76);
+  color: var(--color-fg-muted, light-dark(#8b949e, #656d76));
 }
 
 .cuv-footer-item {
@@ -166,7 +166,7 @@
   width: 12px;
   height: 12px;
   flex-shrink: 0;
-  color: var(--color-fg-muted, #656d76);
+  color: var(--color-fg-muted, light-dark(#8b949e, #656d76));
 }
 
 .cuv-pill {
@@ -178,27 +178,27 @@
 }
 
 .cuv-pill-on {
-  background: var(--color-success-subtle,  #dafbe1);
+  background: var(--color-success-subtle,  light-dark(#0f5323, #dafbe1));
   color: var(--color-success-fg,           #1a7f37);
-  border: 1px solid var(--color-success-muted, #aceebb);
+  border: 1px solid var(--color-success-muted, light-dark(#238636, #aceebb));
 }
 
 .cuv-pill-off {
-  background: var(--color-neutral-muted, rgba(175, 184, 193, 0.2));
-  color: var(--color-fg-muted,           #656d76);
-  border: 1px solid var(--color-border-muted, #d0d7de);
+  background: var(--color-neutral-muted, light-dark(rgba(110, 118, 129, 0.4), rgba(175, 184, 193, 0.2)));
+  color: var(--color-fg-muted,           light-dark(#8b949e, #656d76));
+  border: 1px solid var(--color-border-muted, light-dark(#30363d, #d0d7de));
 }
 
 .cuv-pill-danger {
-  background: var(--color-danger-subtle, #fff0ee);
+  background: var(--color-danger-subtle, light-dark(#490202, #fff0ee));
   color: var(--color-danger-fg,          #cf222e);
-  border: 1px solid var(--color-danger-muted, #ffcece);
+  border: 1px solid var(--color-danger-muted, light-dark(#f85149, #ffcece));
 }
 
 /* ── History section ─────────────────────────────────────────────────── */
 
 .cuv-history {
-  border-top: 1px solid var(--color-border-muted, #d0d7de);
+  border-top: 1px solid var(--color-border-muted, light-dark(#30363d, #d0d7de));
   padding-top: 10px;
 }
 
@@ -208,7 +208,7 @@
   gap: 5px;
   font-size: 12px;
   font-weight: 600;
-  color: var(--color-fg-muted, #656d76);
+  color: var(--color-fg-muted, light-dark(#8b949e, #656d76));
   cursor: pointer;
   list-style: none;        /* Firefox */
   user-select: none;
@@ -224,7 +224,7 @@
   height: 14px;
   flex-shrink: 0;
   transition: transform 0.2s ease;
-  color: var(--color-fg-muted, #656d76);
+  color: var(--color-fg-muted, light-dark(#8b949e, #656d76));
 }
 
 details.cuv-history:not([open]) .cuv-history-chevron {
@@ -233,7 +233,7 @@ details.cuv-history:not([open]) .cuv-history-chevron {
 
 .cuv-history-empty {
   font-size: 12px;
-  color: var(--color-fg-muted, #656d76);
+  color: var(--color-fg-muted, light-dark(#8b949e, #656d76));
   font-style: italic;
   margin: 0 0 4px;
 }
@@ -263,12 +263,12 @@ details.cuv-history:not([open]) .cuv-history-chevron {
 .cuv-chart-scale::before {
   content: '';
   flex: 1;
-  border-top: 1px dashed var(--color-border-default, #d0d7de);
+  border-top: 1px dashed var(--color-border-default, light-dark(#30363d, #d0d7de));
 }
 
 .cuv-chart-scale-label {
   font-size: 10px;
-  color: var(--color-fg-subtle, #6e7781);
+  color: var(--color-fg-subtle, light-dark(#8b949e, #6e7781));
   white-space: nowrap;
 }
 
@@ -300,14 +300,14 @@ details.cuv-history:not([open]) .cuv-history-chevron {
   width: 1px;
   flex-shrink: 0;
   align-self: stretch;
-  background: var(--color-border-default, #d0d7de);
+  background: var(--color-border-default, light-dark(#30363d, #d0d7de));
   margin: 0 3px;
   cursor: default;
 }
 
 .cuv-chart-caption {
   font-size: 11px;
-  color: var(--color-fg-subtle, #6e7781);
+  color: var(--color-fg-subtle, light-dark(#8b949e, #6e7781));
   text-align: right;
   margin: 4px 0 0;
 }
@@ -321,22 +321,21 @@ details.cuv-history:not([open]) .cuv-history-chevron {
   gap: 6px;
   padding: 6px 10px;
   border-radius: 6px;
-  background: var(--color-canvas-subtle, #f6f8fa);
-  border: 1px solid var(--color-border-muted, #d0d7de);
+  background: var(--color-canvas-subtle, light-dark(#161b22, #f6f8fa));
+  border: 1px solid var(--color-border-muted, light-dark(#30363d, #d0d7de));
   font-size: 12px;
-  color: var(--color-fg-muted, #656d76);
+  color: var(--color-fg-muted, light-dark(#8b949e, #656d76));
 }
 
 .cuv-prev-label {
   font-weight: 600;
-  color: var(--color-fg-default, #1f2328);
+  color: var(--color-fg-default, light-dark(#e6edf3, #1f2328));
 }
 
 .cuv-prev-range {
-  color: var(--color-fg-subtle, #6e7781);
+  color: var(--color-fg-subtle, light-dark(#8b949e, #6e7781));
 }
 
 .cuv-prev-stat {
   margin-left: auto;
 }
-
